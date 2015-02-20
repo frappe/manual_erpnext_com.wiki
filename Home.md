@@ -1,6 +1,6 @@
 ## Index
 
-## Setup
+### Setup
 
 - setting up your business
   - locations
@@ -136,7 +136,7 @@
 - maintenance schedule
 - maintenance visit
 
-## website
+### website
 
 - blog
 - web pages
@@ -146,9 +146,9 @@
 - shipping
 - web forms
 
-## portal
+### portal
 
-## customize
+### customize
 
 - scripts
 - forms (custom doctype)
